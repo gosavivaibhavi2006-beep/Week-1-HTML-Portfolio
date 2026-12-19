@@ -5,21 +5,33 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <meta name="description" content="Personal portfolio of Vaibhavi Gosavi, a Computer Science Engineering student.">
+
+    <meta name="description"
+        content="Personal portfolio of Vaibhavi Gosavi, a Computer Science Engineering student.">
+
     <title>Vaibhavi Gosavi | Personal Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
     <!-- Header Section -->
-    <header>
+    <header id="home">
         <h1>Vaibhavi Gosavi</h1>
+
         <p>Third-Year BE Computer Science & Engineering Student</p>
+
         <p>Exploring Technology | Web Development | Artificial Intelligence</p>
     </header>
 
-    <!-- Navigation Menu -->
+
+    <!-- Navigation Section -->
     <nav>
         <ul>
             <li><a href="#home">Home</a></li>
@@ -28,18 +40,26 @@
             <li><a href="#projects">Projects</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
+
+        <button id="themeToggle" type="button">
+            🌙 Dark Mode
+        </button>
     </nav>
 
-    <main id="home">
+
+    <main>
 
         <!-- About Section -->
         <section id="about">
+
             <h2>About Me</h2>
 
-            <img src="https://placehold.co/180x180/e8eaf6/283593?text=VG"
-                 alt="Portfolio profile placeholder for Vaibhavi Gosavi"
-                 width="180"
-                 height="180">
+            <img
+                src="https://placehold.co/180x180/e8eaf6/283593?text=VG"
+                alt="Portfolio profile placeholder for Vaibhavi Gosavi"
+                width="180"
+                height="180"
+                class="profile-image">
 
             <p>
                 Hello! I am Vaibhavi Gosavi, a third-year
@@ -61,11 +81,13 @@
 
         </section>
 
+
         <!-- Skills Section -->
         <section id="skills">
+
             <h2>My Technical Skills</h2>
 
-            <ul>
+            <ul class="skills-list">
                 <li>Python</li>
                 <li>C and C++</li>
                 <li>HTML5</li>
@@ -79,105 +101,164 @@
 
         </section>
 
+
         <!-- Projects Section -->
         <section id="projects">
+
             <h2>My Projects</h2>
 
-            <!-- Project 1 -->
-            <article>
-                <h3>1. Campus Connect</h3>
+            <div class="project-container">
 
-                <img src="https://placehold.co/300x150/e8eaf6/283593?text=Campus+Connect"
-                     alt="Campus Connect project preview"
-                     width="300"
-                     height="150">
+                <!-- Project 1 -->
+                <article class="project-card">
 
-                <p>
-                    Campus Connect is a web-based platform developed
-                    using Python Flask, HTML, CSS and SQLite.
-                    It helps students and faculty access attendance,
-                    events, announcements and learning resources.
-                </p>
-            </article>
+                    <h3>1. Campus Connect</h3>
 
-            <!-- Project 2 -->
-            <article>
-                <h3>2. College Finder</h3>
+                    <img
+                        src="https://placehold.co/300x150/e8eaf6/283593?text=Campus+Connect"
+                        alt="Campus Connect project preview">
 
-                <img src="https://placehold.co/300x150/e8eaf6/283593?text=College+Finder"
-                     alt="College Finder project preview"
-                     width="300"
-                     height="150">
+                    <p>
+                        Campus Connect is a web-based platform developed
+                        using Python Flask, HTML, CSS and SQLite.
+                        It helps students and faculty access attendance,
+                        events, announcements and learning resources.
+                    </p>
 
-                <p>
-                    College Finder is a Django-based web application
-                    that demonstrates user authentication and CRUD
-                    operations for managing college information.
-                </p>
-            </article>
+                </article>
 
-            <!-- Project 3 -->
-            <article>
-                <h3>3. Retail Sales Analytics</h3>
 
-                <img src="https://placehold.co/300x150/e8eaf6/283593?text=Retail+Analytics"
-                     alt="Retail Sales Analytics project preview"
-                     width="300"
-                     height="150">
+                <!-- Project 2 -->
+                <article class="project-card">
 
-                <p>
-                    Retail Sales Analytics is a data analysis project
-                    using Python, Pandas, SQL and Google Colab.
-                    It explores sales, profit, customer trends
-                    and business performance.
-                </p>
-            </article>
+                    <h3>2. College Finder</h3>
+
+                    <img
+                        src="https://placehold.co/300x150/e8eaf6/283593?text=College+Finder"
+                        alt="College Finder project preview">
+
+                    <p>
+                        College Finder is a Django-based web application
+                        that demonstrates user authentication and CRUD
+                        operations for managing college information.
+                    </p>
+
+                </article>
+
+
+                <!-- Project 3 -->
+                <article class="project-card">
+
+                    <h3>3. Retail Sales Analytics</h3>
+
+                    <img
+                        src="https://placehold.co/300x150/e8eaf6/283593?text=Retail+Analytics"
+                        alt="Retail Sales Analytics project preview">
+
+                    <p>
+                        Retail Sales Analytics is a data analysis project
+                        using Python, Pandas, SQL and Google Colab.
+                        It explores sales, profit, customer trends
+                        and business performance.
+                    </p>
+
+                </article>
+
+            </div>
 
         </section>
 
+
         <!-- Contact Section -->
         <section id="contact">
+
             <h2>Contact Me</h2>
 
-            <p>Feel free to contact me for collaboration,
-               learning opportunities and projects.</p>
+            <p>
+                Feel free to contact me for collaboration,
+                learning opportunities and projects.
+            </p>
 
-            <form action="#" method="post">
+            <form id="contactForm" novalidate>
 
-    <label for="name">Your Name:</label>
-    <input type="text" id="name" name="name"
-           placeholder="Enter your name" required>
+                <label for="name">Your Name:</label>
 
-    <label for="email">Your Email:</label>
-    <input type="email" id="email" name="email"
-           placeholder="Enter your email" required>
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your name"
+                    required>
 
-    <label for="message">Your Message:</label>
-    <textarea id="message" name="message"
-              rows="5"
-              placeholder="Write your message here"
-              required></textarea>
 
-    <button type="submit">Send Message</button>
+                <label for="email">Your Email:</label>
 
-</form>
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email"
+                    aria-describedby="emailError">
+
+                <p id="emailError" class="error-message" aria-live="polite"></p>
+
+
+                <label for="message">Your Message:</label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="5"
+                    placeholder="Write your message here"
+                    required></textarea>
+
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+                <p id="formSuccess" class="success-message" aria-live="polite"></p>
+
+            </form>
+
         </section>
 
     </main>
 
+
     <!-- Footer Section -->
     <footer>
+
         <p>&copy; 2026 Vaibhavi Gosavi. All Rights Reserved.</p>
 
         <p>
             Connect with me:
-            <a href="https://github.com/gosavivaibhavi2006-beep"
-               target="_blank">GitHub</a>
+
+            <a
+                href="https://github.com/gosavivaibhavi2006-beep"
+                target="_blank"
+                rel="noopener noreferrer">GitHub</a>
+
             |
-            <a href="https://www.linkedin.com/in/vaibhavi-gosavi-254612349/"
-               target="_blank">LinkedIn</a>
+
+            <a
+                href="https://www.linkedin.com/in/vaibhavi-gosavi-254612349/"
+                target="_blank"
+                rel="noopener noreferrer">LinkedIn</a>
         </p>
+
     </footer>
+
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" type="button" title="Back to Top"
+        aria-label="Back to Top">
+        ↑
+    </button>
+
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
 
 </body>
 </html>
